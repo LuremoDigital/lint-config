@@ -6,10 +6,11 @@ ESLint and Prettier configuration for Vite, Vue and TypeScript projects. See
 ## Install
 
 ```bash
-npm install --save-dev @luremo/lint-config eslint prettier typescript
+npm install --save-dev @luremo/lint-config eslint prettier typescript@6
 ```
 
-The ESLint and Prettier plugins come with the package.
+The ESLint and Prettier plugins come with the package. It needs ESLint 10, and
+TypeScript below 6.1 because typescript-eslint does not support 7 yet.
 
 ## ESLint
 
