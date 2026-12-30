@@ -1,6 +1,6 @@
 {
     "name": "@luremo/lint-config",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "description": "ESLint and Prettier configuration for Vite, Vue and TypeScript projects.",
     "license": "MIT",
     "repository": {
@@ -25,7 +25,7 @@
         "prettier.d.ts"
     ],
     "engines": {
-        "node": ">=20.19"
+        "node": "^20.19.0 || ^22.13.0 || >=24"
     },
     "scripts": {
         "test": "node --test \"test/*.test.js\"",
@@ -33,26 +33,26 @@
         "format:check": "prettier . --check"
     },
     "dependencies": {
-        "@eslint/js": "^9.39.5",
+        "@eslint/js": "^10.0.1",
         "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-        "@stylistic/eslint-plugin": "^5.10.0",
-        "@tanstack/eslint-plugin-query": "^5.104.1",
-        "eslint-config-prettier": "^10.1.8",
-        "eslint-plugin-playwright": "^2.12.0",
-        "eslint-plugin-vue": "^10.11.1",
-        "globals": "^16.5.0",
+        "@stylistic/eslint-plugin": "^6.1.1",
+        "@tanstack/eslint-plugin-query": "^5.108.11",
+        "eslint-config-prettier": "^10.2.0",
+        "eslint-plugin-playwright": "^2.12.3",
+        "eslint-plugin-vue": "^10.14.0",
+        "globals": "^17.15.1",
         "prettier-plugin-organize-attributes": "^1.0.0",
         "prettier-plugin-tailwindcss": "^0.8.1",
-        "typescript-eslint": "^8.71.0"
+        "typescript-eslint": "^8.77.0"
     },
     "peerDependencies": {
-        "eslint": "^9.39.0",
+        "eslint": "^10.0.0",
         "prettier": "^3.0.0",
         "typescript": ">=5.6.0 <6.1.0"
     },
     "devDependencies": {
-        "eslint": "^9.39.5",
-        "prettier": "^3.9.9",
+        "eslint": "^10.17.0",
+        "prettier": "^3.10.3",
         "typescript": "^6.0.3"
     }
 }
